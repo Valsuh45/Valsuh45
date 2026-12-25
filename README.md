@@ -1,6 +1,6 @@
 # Hi there, I'm Valantine 👋  
 
-I am a passionate Full Stack Engineer with a strong focus on building efficient, scalable, and impactful solutions. My expertise spans multiple programming languages and frameworks, and I enjoy collaborating on open-source projects while continuously expanding my knowledge in emerging technologies.
+I am a passionate Full Stack Engineer and System Administrator with a strong focus on building efficient, scalable, and impactful solutions. My expertise spans multiple programming languages and frameworks, and I enjoy collaborating on open-source projects while continuously expanding my knowledge in emerging technologies.
 
 ## 📊 GitHub Stats 
 
@@ -21,6 +21,7 @@ I am a passionate Full Stack Engineer with a strong focus on building efficient,
 ### **Programming Languages:**  
 - TypeScript  
 - JavaScript  
+- Rust  
 - Python  
 - Java  
 - C++  
@@ -29,6 +30,8 @@ I am a passionate Full Stack Engineer with a strong focus on building efficient,
 ### **Frameworks and Libraries:**  
 - Next.js  
 - React  
+- Tauri  
+- Vite  
 - Node.js  
 - Express.js  
 - Flask  
@@ -39,23 +42,27 @@ I am a passionate Full Stack Engineer with a strong focus on building efficient,
 - Docker  
 - Kubernetes  
 - PostgreSQL  
-- tRPC
-- Vercel 
+- Supabase  
+- tRPC  
+- Vercel  
 
 ### **Other Skills:**  
 - Problem Solving  
 - Data Structures and Algorithms  
 - System Design  
-- API Development
+- API Development  
+- DevSecOps & CI/CD Automation  
+- Linux System Administration  
 - Ansible & Automation  
 
 ## 🌱 What I'm Currently Learning  
-- Blockchain and Smart Contracts  
+- Rust for desktop & mobile apps with Tauri  
 - Cloud Computing & DevOps  
+- Blockchain and Smart Contracts  
 
 ## 💬 Let's Connect!  
 - [LinkedIn](https://www.linkedin.com/in/fuh-valantine-4a05602a3)  
 - [Twitter](https://twitter.com/Valsuh45)  
 - [Facebook](https://www.facebook.com/profile.php?id=100082021437691)  
 
-Thanks for visiting my profile! Feel free to reach out if you’d like to collaborate or chat about tech.  
+Thanks for visiting my profile! Feel free to reach out if you'd like to collaborate or chat about tech.  
