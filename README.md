@@ -1,8 +1,8 @@
-# Hi there, I'm Valantine 👋  
+<h1 align="center">Hi there, I'm Valantine 👋</h1>
 
-I am a passionate Full Stack Engineer and System Administrator with a strong focus on building efficient, scalable, and impactful solutions. My expertise spans multiple programming languages and frameworks, and I enjoy collaborating on open-source projects while continuously expanding my knowledge in emerging technologies.
+<p align="center">I am a passionate Full Stack Engineer and System Administrator with a strong focus on building efficient, scalable, and impactful solutions. My expertise spans multiple programming languages and frameworks, and I enjoy collaborating on open-source projects while continuously expanding my knowledge in emerging technologies.</p>
 
-## 📊 GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
 
 <table align="center">
   <tr>
@@ -14,9 +14,11 @@ I am a passionate Full Stack Engineer and System Administrator with a strong foc
   </tr>
 </table>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Valsuh45&color=blue)
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Valsuh45&color=blue" alt="Profile Views" /></p>
 
-## 🛠️ Skill Set
+<h2 align="center">🛠️ Skill Set</h2>
+
+<div align="center">
 
 **Languages**
 
@@ -30,15 +32,20 @@ I am a passionate Full Stack Engineer and System Administrator with a strong foc
 
 ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Docker](https://skillicons.dev/icons?i=docker) ![Kubernetes](https://skillicons.dev/icons?i=kubernetes) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Supabase](https://skillicons.dev/icons?i=supabase) ![Vercel](https://skillicons.dev/icons?i=vercel) ![Linux](https://skillicons.dev/icons?i=linux) ![Ansible](https://skillicons.dev/icons?i=ansible)
 
-**Other Skills:**
-Problem Solving · Data Structures and Algorithms · System Design · API Development · DevSecOps & CI/CD Automation
+</div>
 
-## 🌱 Currently learning Rust/Tauri for desktop & mobile apps, plus cloud computing & DevOps.
+<p align="center"><strong>Other Skills:</strong><br />Problem Solving · Data Structures and Algorithms · System Design · API Development · DevSecOps & CI/CD Automation</p>
 
-## 💬 Let's Connect!
+<h3 align="center">🌱 Currently learning Rust/Tauri for desktop & mobile apps, plus cloud computing & DevOps.</h3>
+
+<h2 align="center">💬 Let's Connect!</h2>
+
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fuh-valantine-4a05602a3)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Valsuh45)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100082021437691)
 
-Thanks for visiting my profile! Feel free to reach out if you'd like to collaborate or chat about tech.  
+</div>
+
+<p align="center">Thanks for visiting my profile! Feel free to reach out if you'd like to collaborate or chat about tech.</p>
