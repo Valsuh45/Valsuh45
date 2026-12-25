@@ -1,8 +1,11 @@
-<h1 align="center">Hi there, I'm Valantine 👋</h1>
+<div align="center">
+<h1>Hi there, I'm Valantine 👋</h1>
+<p>I am a passionate Full Stack Engineer and System Administrator with a strong focus on building efficient, scalable, and impactful solutions. My expertise spans multiple programming languages and frameworks, and I enjoy collaborating on open-source projects while continuously expanding my knowledge in emerging technologies.</p>
+</div>
 
-<p align="center">I am a passionate Full Stack Engineer and System Administrator with a strong focus on building efficient, scalable, and impactful solutions. My expertise spans multiple programming languages and frameworks, and I enjoy collaborating on open-source projects while continuously expanding my knowledge in emerging technologies.</p>
-
-<h2 align="center">📊 GitHub Stats</h2>
+<div align="center">
+<h2>📊 GitHub Stats</h2>
+</div>
 
 <table align="center">
   <tr>
@@ -16,36 +19,26 @@
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=Valsuh45&color=blue" alt="Profile Views" /></p>
 
-<h2 align="center">🛠️ Skill Set</h2>
-
 <div align="center">
-
-**Languages**
-
-![TypeScript](https://skillicons.dev/icons?i=ts) ![JavaScript](https://skillicons.dev/icons?i=js) ![Rust](https://skillicons.dev/icons?i=rust) ![Python](https://skillicons.dev/icons?i=python) ![Java](https://skillicons.dev/icons?i=java) ![C++](https://skillicons.dev/icons?i=cpp) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css)
-
-**Frameworks & Libraries**
-
-![Next.js](https://skillicons.dev/icons?i=nextjs) ![React](https://skillicons.dev/icons?i=react) ![Tauri](https://skillicons.dev/icons?i=tauri) ![Vite](https://skillicons.dev/icons?i=vite) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![Flask](https://skillicons.dev/icons?i=flask) ![Prisma](https://skillicons.dev/icons?i=prisma)
-
-**Tools & Platforms**
-
-![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Docker](https://skillicons.dev/icons?i=docker) ![Kubernetes](https://skillicons.dev/icons?i=kubernetes) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Supabase](https://skillicons.dev/icons?i=supabase) ![Vercel](https://skillicons.dev/icons?i=vercel) ![Linux](https://skillicons.dev/icons?i=linux) ![Ansible](https://skillicons.dev/icons?i=ansible)
-
+<h2>🛠️ Skill Set</h2>
+<h3>Languages</h3>
+<img src="https://skillicons.dev/icons?i=ts,js,rust,python,java,cpp,html,css" alt="Languages" /><br/>
+<h3>Frameworks &amp; Libraries</h3>
+<img src="https://skillicons.dev/icons?i=nextjs,react,tauri,vite,nodejs,express,flask,prisma" alt="Frameworks" /><br/>
+<h3>Tools &amp; Platforms</h3>
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,postgres,supabase,vercel,linux,ansible" alt="Tools" /><br/>
+<p><strong>Other Skills:</strong><br/>Problem Solving &middot; Data Structures and Algorithms &middot; System Design &middot; API Development &middot; DevSecOps &amp; CI/CD Automation</p>
 </div>
 
-<p align="center"><strong>Other Skills:</strong><br />Problem Solving · Data Structures and Algorithms · System Design · API Development · DevSecOps & CI/CD Automation</p>
-
-<h3 align="center">🌱 Currently learning Rust/Tauri for desktop & mobile apps, plus cloud computing & DevOps.</h3>
-
-<h2 align="center">💬 Let's Connect!</h2>
+<div align="center">
+<h3>🌱 Currently learning Rust/Tauri for desktop &amp; mobile apps, plus cloud computing &amp; DevOps.</h3>
+</div>
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fuh-valantine-4a05602a3)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Valsuh45)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100082021437691)
-
+<h2>💬 Let's Connect!</h2>
+<a href="https://www.linkedin.com/in/fuh-valantine-4a05602a3"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://twitter.com/Valsuh45"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
+<a href="https://www.facebook.com/profile.php?id=100082021437691"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 </div>
 
 <p align="center">Thanks for visiting my profile! Feel free to reach out if you'd like to collaborate or chat about tech.</p>
